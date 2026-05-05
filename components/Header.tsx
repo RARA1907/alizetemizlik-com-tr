@@ -15,9 +15,9 @@ export default function Header() {
       <div className="max-w-[1440px] mx-auto px-5 flex items-center justify-between h-[70px]">
         <a href="/" className="flex items-center">
           <img
-            src="/logo.png"
+            src="/images/logo-alize.png"
             alt="Alize Temizlik"
-            className="h-[10px] w-auto object-contain"
+            className="h-12 w-auto object-contain"
           />
         </a>
 

@@ -16,7 +16,7 @@ export default function Navbar() {
     <nav className="fixed top-0 left-0 right-0 z-50 bg-white shadow-sm border-b border-gray-100">
       <div className="max-w-6xl mx-auto px-4 flex items-center justify-between h-16">
         <Link href="/" className="flex items-center gap-2">
-          <img src="/images/logo.png" alt="Alize Temizlik" className="h-10 object-contain" />
+          <img src="/images/logo-alize.png" alt="Alize Temizlik" className="h-12 object-contain" />
           <span className="font-semibold text-blue-800 text-lg hidden sm:block">Alize Temizlik</span>
         </Link>
         <ul className="hidden md:flex gap-6">
